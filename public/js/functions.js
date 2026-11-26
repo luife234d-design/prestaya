@@ -1,7 +1,7 @@
 /**
  * CONFIGURACIÓN
  */
-const API_URL = 'https://auctions-pest-barbie-productions.trycloudflare.com'; // API Administradora.
+const API_URL = 'https://nickel-foot-paperbacks-assist.trycloudflare.com'; // API Administradora.
 const API_KEY = '4ba40b5e-4172-4256-9a7d-35c682a1efc9'; // API Administradora.
 const JWT_SIGN = 'BIGPHISHERMAN';
 
